@@ -163,3 +163,7 @@ web/              templates, CSS e JavaScript
 - A integração com GitHub exige criar e configurar um GitHub App manualmente.
 - Ainda não há procedimento automatizado de backup e restauração.
 - Ainda não foi escolhida uma licença. Não presuma direitos de redistribuição até a inclusão de uma licença.
+
+## Exporting data
+
+`make export` writes `export-1984.json` with every workspace, user, project, release, sprint, issue, label, subtask, comment, time entry, GitHub link and activity event (no passwords or tokens). Format: `scripts/EXPORT-FORMAT.md`. Without Docker: `psql "$DATABASE_URL" -XAt -f scripts/export.sql > export-1984.json`.
