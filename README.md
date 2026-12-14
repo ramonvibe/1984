@@ -1,5 +1,9 @@
 # 1984
 
+> [!NOTE]
+> Substituído pelo **[Motion](https://github.com/ramonvibe/Issue-Tracker)**, que continua a ideia com mais recursos. Este repositório fica como referência de um monólito Go com HTML renderizado no servidor.
+> *EN: superseded by [Motion](https://github.com/ramonvibe/Issue-Tracker). Kept as a reference Go monolith with server-rendered HTML.*
+
 Gerenciador de tarefas, projetos e sprints para pequenas equipes de software. A aplicação é um monólito em Go, usa PostgreSQL e renderiza HTML no servidor. Não precisa de Node.js, Redis ou processo separado de frontend.
 
 > Status: MVP. O fluxo principal funciona, mas o projeto ainda está em desenvolvimento e não foi consolidado para produção.
